@@ -1,11 +1,11 @@
-## Hi there 👋
+## Hi there!
 My name is Diana. Welcome to my GitHub profile. 
 
 I'm an aspiring Data Analyst looking for an internship where I can apply my skills to real-world problems and grow as a professional.
 
 ### Tech Stack:
 - **Languages:** Python (Pandas, Matplotlib, Seaborn), SQL (basic)
-- **Tools:** Jupyter Notebook, Power BI, Excel, Git
+- **Tools:** Jupyter Notebook, Power BI, Excel.
 - **Skills:** Data Cleaning, Exploratory Data Analysis (EDA), Data Visualization, Report Writing
 
 ## Projects
@@ -19,6 +19,6 @@ I'm an aspiring Data Analyst looking for an internship where I can apply my skil
 
 **I'm putting the finishing touches on this project. It will be available on GitHub very soon!**
 
-## 📫 Let's Connect
+## Let's Connect
 - Telegram: t.me/diosd0
 - Email: ostaninadi@yandex.ru
